@@ -1,0 +1,8 @@
+*.gem
+.bundle
+.sass-cache
+_site
+node_modules
+.jekyll-cache
+bin/just-the-docs
+assets/images/.DS_Store
